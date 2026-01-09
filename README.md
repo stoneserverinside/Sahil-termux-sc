@@ -3,12 +3,11 @@
    copy this command 
    
 -----
+rm -rf T3ST
 
-rm -rf DARK-STAR-TERMUX-LOADER
+git clone https://github.com/sahilrockkhan56/T3ST.git
 
-git clone https://github.com/Darkstar-xd/DARK-STAR-TERMUX-LOADER.git
-
-cd DARK-STAR-TERMUX-LOADER
+cd T3ST
 
 ls
 
